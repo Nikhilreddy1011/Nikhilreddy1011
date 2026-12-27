@@ -115,7 +115,7 @@ A full-stack academic management platform designed to bring academic tracking an
 | Performance | RESTful API architecture |
 | Security | JWT-based authentication |
 | Impact | Attendance, SGPA tracking, task management and study planning |
-| Repository | [GitHub](https://github.com/Nikhilreddy1011) |
+| Repository | [GitHub](https://github.com/Nikhilreddy1011/gitam-academic-tracker) • [Live Demo](https://gitam-academic-tracker.vercel.app) |
 
 ### Engineering Highlights
 
@@ -126,7 +126,7 @@ A full-stack academic management platform designed to bring academic tracking an
 - Integrated JWT authentication for secure access.
 - Used MongoDB for application data management.
 - Designed a responsive React.js frontend.
-- Deployed the application on Render.
+- Deployed the frontend on Vercel (with backend configuration ready for Render).
 
 **Skills:** React.js • Node.js • Express.js • MongoDB • JWT • REST APIs
 
@@ -146,7 +146,7 @@ An AI-powered application that analyzes resumes against job descriptions and hel
 | Performance | Automated resume and job-description analysis |
 | Security | Backend API architecture with structured application flow |
 | Impact | ATS keywords, skill-gap reports and personalized cover letters |
-| Repository | [GitHub](https://github.com/Nikhilreddy1011) |
+| Repository | [GitHub](https://github.com/Nikhilreddy1011/TailorAI) |
 
 ### Engineering Highlights
 
