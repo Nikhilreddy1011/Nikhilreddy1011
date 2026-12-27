@@ -13,11 +13,14 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate trophy
-        uses: Erik-Donath/github-profile-trophy@feature/generate-svg
+        uses: ryo-ma/github-profile-trophy@master
         with:
           username: Nikhilreddy1011
-          output_path: trophy.svg
+          output_path: ./trophy.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit trophy
