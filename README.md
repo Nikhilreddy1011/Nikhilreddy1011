@@ -248,12 +248,13 @@ Developed QuizGen, an AI-powered full-stack application for dynamic quiz generat
 <p align="center">
   <img src="./trophy.svg" width="90%" alt="GitHub Trophies"/>
 </p>
+
 ---
 
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nikhilreddy1011&bg_color=0D1117&color=8B5CF6&line=6366F1&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+  <img src="./activity-graph.svg" width="100%" alt="Contribution Activity Graph"/>
 </p>
 
 ---
